@@ -1,0 +1,6 @@
+# Secretos locales
+.env
+.env.*
+!.env.example
+experiments/results/
+experiments/__pycache__/

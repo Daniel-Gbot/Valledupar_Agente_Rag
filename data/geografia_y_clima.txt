@@ -1,0 +1,129 @@
+# Geografía y Clima de Valledupar
+
+## Ubicación General
+- **Departamento**: Cesar (capital)
+- **Coordenadas**: 10°28'N, 73°15'O
+- **Altitud**: 165 msnm (plaza Alfonso López)
+- **Área municipio**: 4,493 km² (3° más grande del Cesar)
+- **Población 2024**: ~530,000 hab. (DANE proyección)
+- **Densidad**: ~118 hab/km²
+- **Huso horario**: UTC-5 (todo el año, sin horario de verano)
+
+## Límites Municipales
+- **Norte**: Villanueva, Urumita, La Jagua del Pilar (La Guajira)
+- **Sur**: Chiriguaná, Curumaní, Pelaya
+- **Este**: Río Cesar (límite con La Guajira), San Juan del Cesar
+- **Oeste**: Sierra Nevada de Santa Marta (límite con Magdalena), Pueblo Bello
+
+## Hidrografía Principal
+
+### Río Guatapurí
+- **Nacimiento**: Sierra Nevada de Santa Marta (Páramo de Los Nevados, ~3,800 msnm)
+- **Recorrido**: 120 km hasta desembocadura en Río Cesar
+- **Paso por Valledupar**: Atraviesa zona urbana (norte-sur), 15 km zona urbana
+- **Afluentes principales**: Río Badillo, Río Guatapurí alto, Quebrada La Popa, Quebrada Hurtado
+- **Uso**: Acueducto municipal (bocatoma La Pedregosa), riego agrícola, recreación
+- **Problemas**: Sedimentación, contaminación urbana, extracción arena/grava, deforestación cuenca alta
+- **Proyectos**: Plan de Ordenamiento de Cuenca (POMCA), recuperación riberas, Parque Lineal
+
+### Río Cesar
+- **Límite oriental** municipio
+- **Nacimiento**: Sierra Nevada (cerca Fondoa)
+- **Desembocadura**: Ciénaga de Zapatosa → Río Magdalena
+- **Importancia**: Eje hídrico regional, navegabilidad histórica
+
+### Otras fuentes hídricas
+- **Quebrada La Popa**: Nace cerro La Popa, cruce sur-norte zona urbana
+- **Quebrada Hurtado**: Sector norte, problemas inundaciones
+- **Ciénaga de Zapatosa** (sur): Humedal Ramsar, 40,000 ha, pesca, biodiversidad
+- **Embalse El Ciruelo** (proyecto): Futuro regulación Guatapurí, energía, riego
+
+## Relieve y Unidades Fisiográficas
+
+### 1. Sierra Nevada de Santa Marta (Oeste - 40% municipio)
+- **Altitud**: 200 - 5,775 msnm (Pico Cristóbal Colón)
+- **Pisos térmicos**: Todos (cálido a nival)
+- **Ecosistemas**: Bosque seco tropical → bosque húmedo → páramo → nieves perpetuas
+- **Parques**: PNN Sierra Nevada (Patrimonio Humanidad UNESCO 1979, Reserva Biosfera 1979)
+- **Pueblos indígenas**: Kogui, Arhuaco, Wiwa, Kankuamo (resguardos en límites)
+- **Ríos nacientes**: Guatapurí, Badillo, Cesar, Fundación, Aracataca, Frío
+
+### 2. Serranía del Perijá (Noreste - límite La Guajira)
+- **Altitud**: 300 - 3,500 msnm
+- **Ecosistemas**: Bosque seco, bosque nublado, páramo
+- **Recursos**: Carbón (Cerrejón zona norte), biodiversidad endémica
+
+### 3. Valle del Río Cesar / Depresión Momposina (Centro-Este - 50%)
+- **Altitud**: 50 - 200 msnm
+- **Origen**: Aluvial, sedimentos cuaternarios
+- **Suelos**: Vertisoles (arcillosos, expansivos), fluvisoles (riberas), aptos agricultura/ganadería
+- **Uso actual**: Ganadería extensiva, arroz, algodón, maíz, palma aceite, urbano
+
+### 4. Cerro La Popa (Icono urbano)
+- **Altitud**: 320 msnm
+- **Ubicación**: Suroriente zona urbana
+- **Antena repetidoras**, mirador turístico, vegetación remanente bosque seco
+- **Leyenda**: "Cerro de la cruz" - cruces en cumbre, peregrinación Semana Santa
+
+## Clima
+
+### Clasificación: Aw (Sabana tropical - Köppen)
+- **Temperatura media anual**: 28.5°C
+- **Temperatura máxima media**: 34.2°C (marzo-abril)
+- **Temperatura mínima media**: 22.8°C (noviembre-diciembre)
+- **Récord histórico**: 42.5°C (abril 2015) / 17.2°C (diciembre 1992)
+- **Amplitud térmica diaria**: 8-12°C
+
+### Precipitación
+- **Promedio anual**: 1,100-1,300 mm
+- **Régimen bimodal**:
+  - **Temporada seca (verano)**: Diciembre - marzo (pico enero)
+  - **Primera temporada lluviosa**: Abril - junio (pico mayo)
+  - **Veranillo de San Juan**: Julio - agosto (disminución relativa)
+  - **Segunda temporada lluviosa**: Septiembre - noviembre (pico octubre)
+- **Días lluvia/año**: 85-100
+- **Evapotranspiración potencial**: ~2,200 mm/año (déficit hídrico neto)
+
+### Humedad y Viento
+- **Humedad relativa media**: 72% (65% verano / 80% invierno)
+- **Vientos**: Alisios del NE (diciembre-abril), brisas valle-montaña diurnas
+- **Velocidad media**: 3-5 m/s, rachas 12 m/s (tormentas)
+
+### Fenómenos Climáticos
+- **El Niño**: Sequías severas, incendios, estrés hídrico (ej. 2015-2016)
+- **La Niña**: Inundaciones, deslizamientos cuenca alta, crecientes Guatapurí (ej. 2010-2011, 2022)
+- **Cambio climático**: Tendencia +0.3°C/década, mayor variabilidad extrema
+
+## Ecosistemas y Biodiversidad
+
+### Bosque Seco Tropical (Bs-T) - Zona urbana y valle
+- **Especies árbol**: Ceiba, caracolí, guayacán, samán, uvito, cardón, trupillo
+- **Fauna**: Iguana, chigüiro, venado cola blanca, mono tití, guacharaca, pavón, tigrillo
+- **Estado**: **Ecosistema más amenazado Colombia** (<8% cobertura original)
+
+### Bosque Húmedo / Nublado (Sierra Nevada >1,000 msnm)
+- **Especies**: Roble, encenillo, frailejón, orquídeas, bromelias
+- **Fauna endémica**: Rana arlequín, colibrí picoespada, oso andino, puma
+
+### Páramo (>3,000 msnm)
+- **Frailejones** (Espeletia spp.), cojines, lagunas glaciares
+- **Regulación hídrica**: Esponja natural ríos Guatapurí, Badillo, Cesar
+
+## Riesgos Naturales
+1. **Inundación**: Riberas Guatapurí, quebradas urbanas (La Popa, Hurtado)
+2. **Deslizamiento**: Laderas Cerro La Popa, faldas Sierra Nevada (zona rural)
+3. **Sequía**: Déficit hídrico verano, afectación acueducto/agricultura
+4. **Incendios forestales**: Verano, Sierra Nevada, Serranía Perijá
+5. **Sismicidad**: Baja-moderada (Falla de Santa Marta, Falla de Oca)
+
+## División Político-Administrativa
+- **Cabecera municipal**: 8 comunas, 120+ barrios
+- **Zona rural**: 18 corregimientos + 50+ veredas
+- **Corregimientos principales**: Badillo, Guacoche, La Mesa, Patillal, Río Seco, Valencia de Jesús, Los Haticos, Caracolí, Mareigua, Las Casitas, El Jabo, La Vega, Los Venados, Alto de la Vuelta, Puerto Arturo, El Periquito, Aguas Blancas, La Paila
+
+## Conectividad Física
+- **Vías nacionales**: Ruta 45 (Tránsito del Caribe) - Bogotá-Valledupar-Riohacha
+- **Vías departamentales**: Valledupar-San Juan del Cesar, Valledupar-Bosconia, Valledupar-Codazzi
+- **Aeropuerto**: Alfonso López (VUP) - 5 km centro, pista 2,400 m, vuelos Bogotá, Medellín, Cartagena, Ríohacha
+- **Ferrocarril**: Ramal La Loma-Valledupar (solo carga carbón, en desuso pasajeros)
+- **Puerto fluvial**: Histórico en Río Cesar (Gamarra), no operativo actual
